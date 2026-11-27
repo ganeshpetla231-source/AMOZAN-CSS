@@ -1,0 +1,11 @@
+#main{
+    border: 0;
+    margin: 0;
+    width: 100%;
+    background-color: blue;
+}
+.main1{
+    padding: 1opx;
+    margin: auto;
+    width: 80%;
+}
